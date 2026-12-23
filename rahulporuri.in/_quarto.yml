@@ -16,6 +16,7 @@ website:
       - about.qmd
       - talks.qmd
       - now.qmd
+      - blog.qmd
     tools:
       - icon: mastodon
         href: https://mastodon.social/@rahulporuri

@@ -1,0 +1,11 @@
+---
+title: "Reach, not Scale"
+description: "Reach and Scale are not the same thing, and in the AI-enabled software era, we don't need to conflate them anymore."
+author: "Poruri Sai Rahul"
+date: "12/23/2026"
+draft: true
+categories:
+    - Software Development
+---
+
+How are reach and scale different
